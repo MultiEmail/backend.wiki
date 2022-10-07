@@ -38,3 +38,29 @@
 ├── typedoc.json
 └── yarn.lock
 ```
+
+# Jsdoc comments
+
+We use [Jsdoc](https://jsdoc.app/) to write documentation within the codebase
+
+Remember to add these tags when you write your own Jsdoc comments
+
+- functions
+
+  - description
+  - @author
+  - @params
+  - @example
+
+- functions with generics
+
+  - description
+  - @author
+  - @params
+  - @typeParam
+  - @example
+
+- constants
+  - description
+  - @author
+  - @constant
